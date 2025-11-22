@@ -20,7 +20,7 @@ function sendToSheet() {
   .then(data => {
     if (data.status === 'Success') {
       // 送信成功後に、指定のURLにリダイレクト
-      window.location.href = "https://forms.gle/Ufr5udqzD6pa9vAz6";
+      window.location.href = "https://docs.google.com/forms/d/e/1FAIpQLSeqW0JN9jkS-_-FnCmX-y4z1CRdewnBU5kq935xj1PXtfZaxg/viewform?usp=header";
     } else {
       alert('エラー: ' + data.message);
     }
